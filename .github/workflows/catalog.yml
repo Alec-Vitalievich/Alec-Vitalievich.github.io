@@ -1,0 +1,46 @@
+name: Refresh app portfolio
+on:
+  schedule:
+    - cron: '9,24,39,54 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/catalog.yml'
+      - 'scripts/catalog.py'
+      - 'scripts/test_catalog.py'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: portfolio-catalog
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.repository == 'Alec-Vitalievich/Alec-Vitalievich.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Test release filtering
+        run: python3 scripts/test_catalog.py
+      - name: Read public releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/catalog.py
+      - name: Save changes and refresh GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add docs/_data/releases.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh published apps and release versions'
+            git push origin HEAD:main
+          fi
+          # Token pushes do not trigger the branch-based Pages build.
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '.commit')
+          if [[ "$latest" != "$(git rev-parse HEAD)" ]] && [[ "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" == "$(git rev-parse HEAD)" ]]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          fi
