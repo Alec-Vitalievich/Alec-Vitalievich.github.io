@@ -14,7 +14,7 @@
 </div>
 <p>{{ app.text | default: release.text | escape }}</p>
 <div class="release"><a href="{{ repo }}/releases/latest" aria-label="{{ name | escape }} release notes">{{ release.tag | escape }}</a> · <time datetime="{{ release.date }}">{{ release.date | date: "%-d %b %Y" }}</time></div>
-{% if desktop %}<small class="notice">Locally signed. Apple hasn’t notarized this build.</small>{% endif %}
+{% if desktop and release.tag == 'v1.0' %}<small class="notice">Locally signed. Apple hasn’t notarized this build.</small>{% endif %}
 <div class="row">
 {% if desktop %}<a href="{{ repo }}/releases/latest/download/Stilltime-Mac.zip">Mac ZIP ↓</a>
 {% elsif app %}<a href="{{ website }}#install" aria-label="Install {{ name | escape }}">Install ↗</a>
