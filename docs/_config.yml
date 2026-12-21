@@ -36,8 +36,6 @@ minima:
   include_custom_head: true
 
 # Includes
-include:
-  - _includes/head-custom.html
 
 # Exclude from processing.
 # The following items will not be processed, by default.

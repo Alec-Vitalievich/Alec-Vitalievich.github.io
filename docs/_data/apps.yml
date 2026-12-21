@@ -1,0 +1,20 @@
+- name: Relevé
+  slug: Relev-
+  category: Ballet & strength
+  devices: iPhone & iPad
+  text: Build a gym routine around ballet training. Check your form with 49 illustrated exercises and see your last weight before each set.
+- name: Petal Study
+  slug: Focus-Study
+  category: Focus timer
+  devices: iPhone & iPad
+  text: Set a timer for a study session, earn coins as you focus and spend them on furniture for your own little room.
+- name: Maison Faun
+  slug: maison-faun
+  category: Knitting
+  devices: iPhone
+  text: Keep your pattern, size and row count together. Pick up the needles again with the next instruction already in view.
+- name: Cygne Élégant
+  slug: cygne-elegant
+  category: Stretching
+  devices: iPhone
+  text: Arrange illustrated stretches into a routine. Let the timer and voice cues tell you when to hold, rest or switch sides.

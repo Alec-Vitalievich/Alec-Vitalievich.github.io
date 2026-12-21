@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 490" fill="none">
+<title>Plan view of a twin-engine jet against a navigation compass</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#9fb3d8" stroke-width=".65"/></pattern>
+<radialGradient id="fade"><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="mask"><ellipse cx="300" cy="245" rx="297" ry="245" fill="url(#fade)"/></mask>
+<linearGradient id="hull" x2="0" y2="1"><stop stop-color="#c9d9fc"/><stop offset=".32" stop-color="#fafcff"/><stop offset=".58" stop-color="#eef4ff"/><stop offset="1" stop-color="#aec5f7"/></linearGradient>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke="#385eca" stroke-width=".55"/></pattern>
+<pattern id="windows" width="5.8" height="6" patternUnits="userSpaceOnUse"><rect x=".6" y="0" width="2.1" height="6" rx=".8" fill="#254baa"/></pattern>
+<path id="tick" d="M0 -187v-6 M0 -187v-6" stroke="#4567ad" stroke-width=".8"/>
+<g id="ticks"><use xlink:href="#tick"/><use xlink:href="#tick" transform="rotate(3)"/><use xlink:href="#tick" transform="rotate(6)"/><use xlink:href="#tick" transform="rotate(9)"/><use xlink:href="#tick" transform="rotate(12)"/><path d="M0 -187v-12" stroke="#4567ad"/></g>
+<g id="sector"><use xlink:href="#ticks"/><use xlink:href="#ticks" transform="rotate(15)"/><use xlink:href="#ticks" transform="rotate(30)"/><use xlink:href="#ticks" transform="rotate(45)"/></g>
+<g id="half" stroke="#1b46ad" stroke-width="1.4" stroke-linejoin="round">
+<path fill="#dce7ff" d="M-176 -9L-212 -76L-225 -81L-219 -70L-220 -10Z"/>
+<path d="M-181 -9L-214 -74L-219 -78M-212 -11L-219 -69M-195 -9L-217 -65M-212 -40L-219 -42" stroke-width=".85"/>
+<path fill="#cedefa" d="M-59 -13L-97 -194L-112 -205L-106 -180L-98 -67L-95 -21Z"/>
+<path fill="#e2edff" d="M62 -18L-94 -195L-113 -213L-111 -199L-100 -179L-79 -68L-80 -15Z"/>
+<path d="M49 -17L-99 -195L-112 -207M-81 -179L-104 -185M-82 -153L-97 -155M-59 -146L-73 -147M-41 -125L-54 -125M-19 -100L-34 -100M-6 -85L-19 -85M10 -67L-3 -67M27 -48L13 -48M44 -28L31 -28" stroke-width=".85"/>
+<path fill="url(#hatch)" d="M-82 -23L-78 -68L-99 -176L-91 -173L-55 -68L-38 -22Z"/>
+<path d="M-55 -68L-79 -68M-52 -60L-81 -60M-43 -35L-80 -35M-68 -107L-86 -109M-76 -132L-91 -134M-65 -68L-53 -22M-66 -68L-94 -170M-83 -72L-61 -73M-80 -50L-49 -50" stroke-width=".8"/>
+<path fill="#bfd0f7" d="M-52 -45L-86 -49Q-109 -47 -85 -44L-52 -41ZM-74 -96L-97 -99Q-113 -97 -96 -95L-74 -93ZM-89 -151L-102 -153L-109 -152L-88 -149Z" stroke-width="1"/>
+<path d="M19 -71H-37L-59 -75L-38 -79H21Z" fill="#b2c9f4"/>
+<path fill="url(#hull)" d="M-7 -82L7 -84Q26 -92 54 -88L57 -85V-64L54 -61Q24 -57 7 -66L-7 -68Z"/>
+<path d="M51 -88V-61M46 -88V-61M20 -88Q16 -75 20 -62M7 -84V-66M12 -75H54M-2 -82V-68M32 -87V-62" stroke-width="1"/>
+<path d="M-72 -18L-73 -36L-48 -38M-39 -26L-55 -75L-88 -169" stroke-width=".75" stroke-dasharray="3 3"/>
+</g>
+</defs>
+<rect width="600" height="490" fill="url(#grid)" mask="url(#mask)" opacity=".7"/>
+<g transform="translate(300 245)">
+<g stroke="#7091ce" stroke-width=".85"><circle r="186"/><circle r="151" stroke-dasharray="3 5"/><circle r="96" opacity=".55"/><path d="M-266 0H266M0 -224V224" stroke-dasharray="9 4 2 4"/>
+<path d="M-243 -152h16m-8 -8v16M220 154h16m-8 -8v16M-243 152h16m-8 -8v16M220 -152h16m-8 -8v16"/></g>
+<g opacity=".68"><use xlink:href="#sector"/><use xlink:href="#sector" transform="rotate(60)"/><use xlink:href="#sector" transform="rotate(120)"/><use xlink:href="#sector" transform="rotate(180)"/><use xlink:href="#sector" transform="rotate(240)"/><use xlink:href="#sector" transform="rotate(300)"/></g>
+<g fill="#46669f" font-family="monospace" font-size="10" text-anchor="middle"><text y="-208">N</text><text y="215">S</text><text x="-211" y="4">W</text><text x="211" y="4">E</text></g>
+<g transform="rotate(-31)">
+<path d="M-305 0H305" stroke="#244fc4" stroke-dasharray="4 6"/>
+<use xlink:href="#half"/><use xlink:href="#half" transform="scale(1 -1)"/>
+<g stroke="#1740a0" stroke-linejoin="round">
+<path d="M-236 0Q-224 -9 -162 -16L-111 -21H163C192 -21 226 -11 229 0C226 11 192 21 163 21H-111L-162 16Q-224 9 -236 0Z" fill="url(#hull)" stroke-width="1.9"/>
+<path d="M-139 -16H158M-139 16H158" stroke-width=".7"/>
+<path d="M-112 -19.8H160V-16H-112ZM-112 19.8H160V16H-112Z" fill="url(#windows)" stroke="none"/>
+<path d="M-136 -18V18M-130 -19V19M-84 -20V20M-46 -20V20M26 -20V20M62 -20V20M115 -20V20M166 -21V21M174 -20V20M187 -18V18M214 -10V10" opacity=".52" stroke-width=".7"/>
+<path fill="#173e93" d="M191 -15L202 -9L205 -2H199L188 -13ZM191 15L202 9L205 2H199L188 13Z"/>
+<path fill="#c3d5ff" d="M-225 0L-203 -5L-111 -2L-100 0L-111 2L-203 5Z"/><path d="M-220 0H-111M-201 -5V5M-26 0H29M1 -8V8"/>
+<circle r="5"/><path d="M-64 -12h17M-64 12h17M121 -12h17M121 12h17"/>
+</g>
+<path d="M251 0l-13 -5 3 5 -3 5Z" fill="#f45c33"/>
+</g></g></svg>
