@@ -18,3 +18,8 @@
   category: Stretching
   devices: iPhone
   text: Arrange illustrated stretches into a routine. Let the timer and voice cues tell you when to hold, rest or switch sides.
+- name: Stilltime
+  slug: Stilltime
+  category: Photo screen saver
+  devices: Apple silicon · macOS 14+
+  text: Turn a favourite photo into a Mac screen saver. Adjust the light, place the clock and date where they fit the picture, then preview it full screen.

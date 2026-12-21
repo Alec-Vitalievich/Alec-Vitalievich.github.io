@@ -1,0 +1,26 @@
+{% assign repo = 'https://github.com/Alec-Vitalievich/' | append: release.slug %}
+{% assign name = app.name | default: release.name %}
+{% assign desktop = false %}
+{% if release.slug == 'Stilltime' %}{% assign desktop = true %}{% endif %}
+{% assign website = repo %}
+{% if app and desktop == false %}{% assign website = '/' | append: release.slug | append: '/' %}{% endif %}
+<article class="card{% if desktop %} spotlight{% endif %}">
+<div class="app-info">
+<div class="intro">
+{% if app %}<img src="/assets/{{ release.slug }}.png" alt="" width="78" height="78">
+{% else %}<div class="letter" aria-hidden="true">{{ name | slice: 0 | upcase | escape }}</div>{% endif %}
+<div><div class="meta">{{ app.category | default: 'Software' | escape }}</div>
+<h3><a href="{{ website }}">{{ name | escape }}</a></h3></div>
+</div>
+<p>{{ app.text | default: release.text | escape }}</p>
+<div class="release"><a href="{{ repo }}/releases/latest" aria-label="{{ name | escape }} release notes">{{ release.tag | escape }}</a> · <time datetime="{{ release.date }}">{{ release.date | date: "%-d %b %Y" }}</time></div>
+{% if desktop %}<small class="notice">Locally signed. Apple hasn’t notarized this build.</small>{% endif %}
+<div class="row">
+{% if desktop %}<a href="{{ repo }}/releases/latest/download/Stilltime-Mac.zip">Mac ZIP ↓</a>
+{% elsif app %}<a href="{{ website }}#install" aria-label="Install {{ name | escape }}">Install ↗</a>
+{% else %}<a href="{{ repo }}/releases/latest">Latest release ↗</a>{% endif %}
+<a class="source" href="{{ repo }}" aria-label="Source code for {{ name | escape }}">Source code</a>
+<small>{{ app.devices | default: release.devices | escape }}</small></div>
+</div>
+{% if desktop %}<a class="preview" href="/assets/stilltime-preview.png"><img src="/assets/stilltime-preview.png" width="998" height="648" alt="Enlarge the Stilltime screen saver preview"></a>{% endif %}
+</article>

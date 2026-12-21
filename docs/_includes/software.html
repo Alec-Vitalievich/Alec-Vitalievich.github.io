@@ -3,24 +3,28 @@
 <div class="section-head"><h2>Apps &amp; software<span>.</span></h2>
 {% if page.url == '/' %}<a href="/projects/">All projects →</a>{% endif %}</div>
 <div class="grid">
-{% for app in site.data.apps %}
-<article class="card">
-<div class="intro"><img src="/assets/{{ app.slug }}.png" alt="" width="78" height="78">
-<div><div class="meta">{{ app.category }}</div><h3><a href="/{{ app.slug }}/">{{ app.name }}</a></h3></div></div>
-<p>{{ app.text }}</p>
-<div class="row"><a href="/{{ app.slug }}/#install" aria-label="Install {{ app.name }}">Install ↗</a>
-<a class="source" href="https://github.com/Alec-Vitalievich/{{ app.slug }}" aria-label="Source code for {{ app.name }}">Source code</a><small>{{ app.devices }}</small></div>
-</article>
+{% assign releases = site.data.releases | sort: "date" | reverse %}
+{% for release in releases %}
+{% assign app = site.data.apps | where: "slug", release.slug | first %}
+{% include app-card.html %}
 {% endfor %}
+
 </div>
 </div>
 </section>
+{% assign slugs = releases | map: "slug" %}
+{% unless slugs contains 'Sunleaf-Journey' and slugs contains 'ai-discord-bot' %}
 <section class="wrap work" id="software">
 <h2>Other projects<span>.</span></h2>
+{% unless slugs contains 'Sunleaf-Journey' %}
 <a class="entry" href="https://github.com/Alec-Vitalievich/Sunleaf-Journey">
 <div><div class="meta">C++ / SFML</div><h3>Sunleaf Journey</h3></div>
 <p>Guide a plant through caves, forests and gardens in search of sunlight. Two teammates and I built this platformer in three weeks to explore object-oriented game design.</p><span aria-label="View on GitHub">↗</span></a>
+{% endunless %}
+{% unless slugs contains 'ai-discord-bot' %}
 <a class="entry" href="https://github.com/Alec-Vitalievich/ai-discord-bot">
 <div><div class="meta">AI integration</div><h3>Discord bot</h3></div>
 <p>A Discord bot that brings AI chat, image generation and music generation into a server.</p><span aria-label="View on GitHub">↗</span></a>
+{% endunless %}
 </section>
+{% endunless %}

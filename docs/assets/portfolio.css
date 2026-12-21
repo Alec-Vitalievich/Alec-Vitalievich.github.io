@@ -103,3 +103,20 @@ nav{gap:13px;font-size:13px}.github span,.card h3 a:after{display:none}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 @media(max-width:355px){.row small{display:none}.actions{gap:14px}.btn{padding-inline:13px}nav{gap:11px}.mail{font-size:16px}.bottom div{font-size:13px}.intro h3{font-size:22px}}
+.app-info{display:flex;flex-direction:column;flex:1;min-width:0}
+.app-info h3,.app-info p,.release,.row{overflow-wrap:anywhere}
+.app-info p{padding-bottom:15px}
+.release{font:13px/1.6 var(--mono);color:var(--text);margin-bottom:17px}
+.release a{position:relative;color:var(--blue);font-weight:600}
+.release a:hover{text-decoration:underline}
+.letter{display:grid;place-items:center;border-radius:23%;width:78px;aspect-ratio:1;flex:none;background:var(--wash);color:var(--blue);font-weight:600;font-size:32px}
+.spotlight{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;order:-1}
+.spotlight h3 a:after{display:none}
+.preview{position:relative;display:block}
+.preview img{width:100%;height:auto;display:block;border-radius:12px}
+.notice{margin-bottom:16px}
+.grid .card:last-child:nth-child(even):not(.spotlight){grid-column:1/-1}
+.row{flex-wrap:wrap;row-gap:10px}
+@media(max-width:950px){.letter{width:58px}.spotlight{gap:4%}}
+@media(max-width:780px){.spotlight{display:flex;align-items:stretch;gap:20px}}
+@media(max-width:450px){.spotlight .row small{display:block;width:100%}}
