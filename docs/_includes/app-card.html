@@ -3,7 +3,7 @@
 {% assign desktop = false %}
 {% if release.slug == 'Stilltime' %}{% assign desktop = true %}{% endif %}
 {% assign website = repo %}
-{% if app and desktop == false %}{% assign website = '/' | append: release.slug | append: '/' %}{% endif %}
+{% if app %}{% assign website = '/' | append: release.slug | append: '/' %}{% endif %}
 <article class="card{% if desktop %} spotlight{% endif %}">
 <div class="app-info">
 <div class="intro">
@@ -22,5 +22,5 @@
 <a class="source" href="{{ repo }}" aria-label="Source code for {{ name | escape }}">Source code</a>
 <small>{{ app.devices | default: release.devices | escape }}</small></div>
 </div>
-{% if desktop %}<a class="preview" href="/assets/stilltime-preview.png"><img src="/assets/stilltime-preview.png" width="998" height="648" alt="Enlarge the Stilltime screen saver preview"></a>{% endif %}
+{% if desktop %}<a class="preview" href="{{ website }}#preview"><img src="/assets/stilltime-preview.png" width="998" height="648" alt="Try the Stilltime live clock preview"></a>{% endif %}
 </article>
