@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "cygne-elegant",
+    "name": "cygne elegant",
+    "tag": "v2.1.1",
+    "date": "2026-12-20",
+    "text": "Explore the latest release, downloads and project documentation on GitHub.",
+    "devices": "iOS"
+  },
+  {
+    "slug": "Focus-Study",
+    "name": "Focus Study",
+    "tag": "v1.0.0",
+    "date": "2026-12-21",
+    "text": "Choose a task, start a focus session and earn coins to decorate your own little study room.",
+    "devices": "iOS"
+  },
+  {
+    "slug": "maison-faun",
+    "name": "maison faun",
+    "tag": "v2.3.0",
+    "date": "2026-12-20",
+    "text": "Explore the latest release, downloads and project documentation on GitHub.",
+    "devices": "iOS"
+  },
+  {
+    "slug": "Relev-",
+    "name": "Relev",
+    "tag": "v1.0.0",
+    "date": "2026-12-21",
+    "text": "Follow three days of ballet conditioning or build your own gym routine.",
+    "devices": "iOS"
+  },
+  {
+    "slug": "Stilltime",
+    "name": "Stilltime",
+    "tag": "v1.0",
+    "date": "2026-12-21",
+    "text": "A photo screen saver for macOS with a customizable clock, date, framing and dimming.",
+    "devices": "macOS"
+  }
+]
