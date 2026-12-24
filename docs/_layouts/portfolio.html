@@ -5,7 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ page.title }} · Alec Vitalievich</title>
 <meta name="description" content="{{ page.description | escape }}">
-<meta name="theme-color" content="#fafbf9">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fafbf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1626" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/share.png' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Alec Vitalievich, aerospace engineering and computer science">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/portfolio.css">
