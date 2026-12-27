@@ -1,5 +1,13 @@
 [
   {
+    "slug": "armoire",
+    "name": "armoire",
+    "tag": "v1.0.0",
+    "date": "2026-12-27",
+    "text": "A home stock app for iPhone",
+    "devices": "iOS"
+  },
+  {
     "slug": "cygne-elegant",
     "name": "cygne elegant",
     "tag": "v2.8.0",
