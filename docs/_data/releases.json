@@ -10,7 +10,7 @@
   {
     "slug": "cygne-elegant",
     "name": "cygne elegant",
-    "tag": "v2.9.0",
+    "tag": "v2.10.1",
     "date": "2026-12-29",
     "text": "Explore the latest release, downloads and project documentation on GitHub.",
     "devices": "iOS"
@@ -18,7 +18,7 @@
   {
     "slug": "Focus-Study",
     "name": "Focus Study",
-    "tag": "v2.2.0",
+    "tag": "v2.3.1",
     "date": "2026-12-29",
     "text": "Choose a task, start a focus session and earn coins to decorate your own little study room.",
     "devices": "iOS"
@@ -26,16 +26,16 @@
   {
     "slug": "maison-faun",
     "name": "maison faun",
-    "tag": "v2.8.0",
-    "date": "2026-12-26",
+    "tag": "v2.9.2",
+    "date": "2026-12-29",
     "text": "Explore the latest release, downloads and project documentation on GitHub.",
     "devices": "iOS"
   },
   {
     "slug": "Relev-",
     "name": "Relev",
-    "tag": "v1.10.0",
-    "date": "2026-12-28",
+    "tag": "v1.11.0",
+    "date": "2026-12-29",
     "text": "Follow three days of ballet conditioning or build your own gym routine.",
     "devices": "iOS"
   },
